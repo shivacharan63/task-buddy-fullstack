@@ -7,7 +7,8 @@ import ProgressTracker from "./components/ProgressTracker";
 
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api";
+// LIVE RENDER BACKEND URL
+const API_URL = "https://task-buddy-fullstack.onrender.com/api";
 
 function App() {
   const [token, setToken] = useState(
